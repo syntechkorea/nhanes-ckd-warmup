@@ -1,0 +1,5 @@
+,RIDAGEYR,RIDAGEYR,RIDAGEYR,LBXSCR,LBXSCR,LBXSCR,egfr,egfr,egfr
+,count,mean,std,count,mean,std,count,mean,std
+is_ckd_egfr,,,,,,,,,
+False,4473,49.59,17.08,4473,0.83,0.19,4473,97.72,17.97
+True,443,70.73,10.43,443,1.66,1.25,443,46.16,12.53
